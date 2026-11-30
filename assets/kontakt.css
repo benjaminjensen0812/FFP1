@@ -88,20 +88,18 @@
 }
 
 .stadionkort {
-    margin: 0;
-}
-
-.stadionkort img {
     display: block;
     width: 100%;
     height: auto;
+    min-height: 15rem;
+    aspect-ratio: 850 / 567;
+    border: 0;
     background: var(--kortgroen);
 }
 
-.stadionkort figcaption {
-    margin-top: 0.25rem;
-    font-size: 0.8125rem;
-    text-align: end;
+.stadionkort:focus-visible {
+    outline: 3px solid var(--moerkegroen);
+    outline-offset: 4px;
 }
 
 .rutevejledning {
