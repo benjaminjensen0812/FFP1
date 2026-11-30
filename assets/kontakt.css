@@ -1,0 +1,156 @@
+.kontaktside nav a {
+    display: flex;
+    align-items: center;
+    min-height: 2.75rem;
+}
+
+.kontakt-indhold {
+    display: grid;
+    gap: clamp(3.5rem, 11.111vw, 10rem);
+    padding-block: clamp(2.5rem, 5.694vw, 5.125rem) clamp(3.5rem, 11.111vw, 10rem);
+}
+
+.kontakt-indhold h2 {
+    font-size: clamp(2rem, 3.472vw, 3.125rem);
+}
+
+.kontakt-intro h1 {
+    font-size: clamp(2.5rem, 4.167vw, 3.75rem);
+    line-height: 1.05;
+}
+
+.kontakt-intro h1 span {
+    display: block;
+}
+
+.kontakt-intro p {
+    max-width: 57.5rem;
+    margin-block: clamp(1.25rem, 4.514vw, 4.0625rem) clamp(1.25rem, 2.083vw, 1.875rem);
+    font-size: clamp(1.125rem, 2.083vw, 1.875rem);
+    line-height: 1.8;
+}
+
+.kontakt-intro .knap {
+    width: min(100%, 25.125rem);
+    border-radius: var(--runding);
+    background: var(--moerkegroen);
+    color: white;
+    font-weight: 500;
+    text-align: center;
+}
+
+.kontakt-intro .knap:focus-visible {
+    outline-color: var(--moerkegroen);
+}
+
+.kontakt-og-kort {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(2.5rem, 5.556vw, 5rem) 1.25rem;
+}
+
+.kontakt-note {
+    margin-block: 0.75rem 1rem;
+}
+
+.kontakt-og-kort address {
+    font-style: normal;
+}
+
+.kontaktkortliste {
+    display: grid;
+    gap: clamp(0.75rem, 1.806vw, 1.625rem);
+    max-width: 34.6875rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.kontaktkort {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(0.75rem, 1.389vw, 1.25rem);
+    min-height: clamp(5.5rem, 9.028vw, 8.125rem);
+    padding: 1rem clamp(0.875rem, 2.083vw, 1.875rem);
+    border-radius: var(--runding);
+    background: var(--kortgroen);
+    font-size: clamp(1rem, 1.736vw, 1.5625rem);
+    overflow-wrap: anywhere;
+}
+
+.kontaktkort img {
+    filter: brightness(0);
+}
+
+.kontaktkort p {
+    font-weight: 600;
+}
+
+.stadionkort {
+    margin: 0;
+}
+
+.stadionkort img {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: var(--kortgroen);
+}
+
+.stadionkort figcaption {
+    margin-top: 0.25rem;
+    font-size: 0.8125rem;
+    text-align: end;
+}
+
+.rutevejledning {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding-block: 0.625rem;
+    font-weight: 600;
+}
+
+.traener-intro {
+    margin-top: 1rem;
+    font-size: clamp(1rem, 1.389vw, 1.25rem);
+}
+
+.traenerkort {
+    row-gap: clamp(1.25rem, 4.514vw, 4.0625rem);
+}
+
+.traenerkort .kort {
+    padding-block: clamp(1.5rem, 3.472vw, 3.125rem);
+}
+
+.traenerkort .kort p a {
+    display: inline-block;
+    min-height: 0;
+    margin: 0;
+}
+
+.traenerkort .kort > a {
+    align-self: flex-start;
+    min-height: 2.75rem;
+}
+
+.kontaktkort a,
+.rutevejledning,
+.traenerkort a {
+    color: var(--moerkegroen);
+}
+
+.kontaktkort a,
+.find-vej a,
+.traenerkort a,
+.kontaktside .sidefod address a {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+
+@media (max-width: 50rem) {
+    .kontakt-og-kort {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

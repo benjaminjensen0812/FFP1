@@ -1,0 +1,74 @@
+.hold-indhold {
+    padding-block: clamp(2.5rem, 5.694vw, 5.125rem) clamp(4rem, 18.264vw, 16.4375rem);
+}
+
+.hold-indhold h1 {
+    margin-bottom: clamp(2rem, 5.694vw, 5.125rem);
+    font-size: clamp(2.5rem, 4.167vw, 3.75rem);
+    line-height: 1.1;
+}
+
+.holdgruppe + .holdgruppe {
+    margin-top: var(--sektionsafstand);
+}
+
+.holdgruppe h2 {
+    font-size: clamp(1.75rem, 2.778vw, 2.5rem);
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.holdgruppe .kortliste {
+    margin-top: clamp(1rem, 1.736vw, 1.5625rem);
+}
+
+.holdkort {
+    line-height: 1.6;
+}
+
+.holdkort dl,
+.holdkort dd {
+    margin: 0;
+}
+
+.holdkort dl {
+    max-width: 22rem;
+}
+
+.holdkort dl > div + div {
+    margin-top: clamp(1rem, 2.847vw, 2.5625rem);
+    padding-top: clamp(1rem, 2.847vw, 2.5625rem);
+    border-top: 1px solid color-mix(in srgb, var(--moerkegroen) 30%, transparent);
+}
+
+.holdkort dt {
+    font-weight: 600;
+}
+
+.holdkort dl > div:nth-child(-n + 2) dd {
+    min-height: 2lh;
+}
+
+.traeningstid {
+    display: block;
+}
+
+.hold-indhold .proevetraening {
+    margin-top: clamp(4rem, 19.931vw, 17.9375rem);
+}
+
+.hold-indhold .proevetraening h2 {
+    font-size: clamp(2rem, 3.472vw, 3.125rem);
+}
+
+.hold-indhold .proevetraening .knap {
+    gap: 0.5rem;
+    padding-inline: 0.75rem;
+    text-align: center;
+}
+
+@media (min-width: 50.01rem) {
+    .hold-indhold .proevetraening .knap {
+        width: min(40%, 29.375rem);
+    }
+}

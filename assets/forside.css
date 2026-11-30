@@ -1,0 +1,377 @@
+@font-face {
+    font-family: Inter;
+    src: url("inter.woff2") format("woff2");
+    font-weight: 400 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Oswald;
+    src: url("oswald.woff2") format("woff2");
+    font-weight: 400 700;
+    font-display: swap;
+}
+
+:root {
+    --klubgroen: #1ba653;
+    --moerkegroen: #00712d;
+    --kortgroen: rgb(32 180 92 / 25%);
+    --lysbund: #fafafa;
+    --tekst: #171717;
+    --tekst-paa-groen: #102917;
+    --overskrift: Oswald, "Arial Narrow", sans-serif;
+    --sidekant: clamp(1rem, 2.778vw, 2.5rem);
+    --sektionsafstand: clamp(4rem, 9.653vw, 8.6875rem);
+    --runding: 1.25rem;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--lysbund);
+    color: var(--tekst);
+    font-family: Inter, Arial, sans-serif;
+    line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin: 0;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--overskrift);
+}
+
+h2 {
+    font-size: clamp(2rem, 4.167vw, 3.75rem);
+    line-height: 1.1;
+    font-weight: 600;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+
+a:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 4px;
+}
+
+.sidebredde {
+    width: min(100%, 90rem);
+    margin-inline: auto;
+    padding-inline: var(--sidekant);
+}
+
+.sidehoved,
+.sidefod {
+    background: var(--klubgroen);
+    color: white;
+}
+
+.sidehoved-indhold,
+.klubnavn,
+nav ul {
+    display: flex;
+    align-items: center;
+}
+
+.sidehoved-indhold {
+    justify-content: space-between;
+    gap: 1rem 2rem;
+    min-height: clamp(7rem, 12.5vw, 11.25rem);
+    padding-block: 1rem;
+}
+
+.klubnavn {
+    font-family: var(--overskrift);
+    font-size: clamp(1.5rem, 3.472vw, 3.125rem);
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.klubnavn img {
+    display: block;
+    width: clamp(4.5rem, 10.278vw, 9.25rem);
+    height: auto;
+}
+
+nav ul,
+.sidefod ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul {
+    flex-wrap: wrap;
+    gap: 0.5rem clamp(1rem, 5.2vw, 4.6875rem);
+    font-size: clamp(1rem, 2.083vw, 1.875rem);
+}
+
+nav a {
+    display: block;
+    padding-block: 0.375rem;
+    white-space: nowrap;
+}
+
+nav [aria-current="page"] {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+
+.hero {
+    position: relative;
+    isolation: isolate;
+    background: var(--moerkegroen);
+    color: white;
+}
+
+.hero-foto,
+.hero::before {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.hero-foto {
+    z-index: -2;
+    object-fit: cover;
+}
+
+.hero::before {
+    content: "";
+    z-index: -1;
+    background: linear-gradient(90deg, rgb(0 113 45 / 90%) 28%, rgb(0 113 45 / 10%));
+}
+
+.hero-indhold {
+    min-height: clamp(31rem, 52.083vw, 46.875rem);
+    padding-block: clamp(4rem, 8.333vw, 7.5rem) 3rem;
+}
+
+.hero h1 {
+    font-size: clamp(3rem, 5.556vw, 5rem);
+    line-height: 1.48;
+}
+
+.hero p {
+    max-width: 27.5rem;
+    margin-block: clamp(0.875rem, 2.153vw, 1.9375rem);
+    font-size: clamp(1.125rem, 2.083vw, 1.875rem);
+    line-height: 1.2;
+}
+
+.knap,
+.kort a {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: var(--moerkegroen);
+}
+
+.knap span,
+.kort a span {
+    font-size: 0.75em;
+}
+
+.knap {
+    width: min(100%, 27.5rem);
+    min-height: clamp(3.5rem, 7.639vw, 6.875rem);
+    justify-content: center;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--tekst);
+    border-radius: 0.375rem;
+    background: var(--lysbund);
+    font-size: clamp(1rem, 2.083vw, 1.875rem);
+    font-weight: 700;
+}
+
+.hero-knap {
+    justify-content: space-between;
+    padding-inline-end: clamp(1rem, 2.5vw, 2.25rem);
+    border-radius: var(--runding);
+    font-weight: 400;
+}
+
+.knap:focus-visible {
+    outline-color: white;
+}
+
+.forside-indhold {
+    display: grid;
+    gap: var(--sektionsafstand);
+    padding-block: var(--sektionsafstand);
+}
+
+.kortliste {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin-top: clamp(1.5rem, 3.264vw, 2.9375rem);
+}
+
+.kort {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(0.625rem, 1.458vw, 1.3125rem);
+    padding: clamp(1.5rem, 4.792vw, 4.3125rem) clamp(1rem, 2.083vw, 1.875rem);
+    border-radius: var(--runding);
+    background: var(--kortgroen);
+    font-size: clamp(1rem, 1.736vw, 1.5625rem);
+    line-height: 1.2;
+}
+
+.kort h3 {
+    font-size: clamp(1.375rem, 2.431vw, 2.1875rem);
+    font-weight: 500;
+    line-height: 1.714;
+}
+
+.kort p {
+    max-width: 19.6875rem;
+}
+
+.kort:nth-child(2) p {
+    max-width: 18.4375rem;
+}
+
+.kort a {
+    justify-content: space-between;
+    margin-top: auto;
+    min-height: 1.875rem;
+    font-weight: 500;
+}
+
+.proevetraening {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem 3rem;
+    min-height: clamp(15rem, 23vw, 20.6875rem);
+    padding: clamp(2rem, 4.444vw, 4rem) clamp(1.25rem, 3.125vw, 2.8125rem);
+    background: var(--moerkegroen);
+    color: white;
+}
+
+.proevetraening div {
+    align-self: flex-start;
+}
+
+.proevetraening p {
+    max-width: 33.125rem;
+    margin-top: clamp(0.75rem, 1.736vw, 1.5625rem);
+    font-size: clamp(1.125rem, 2.431vw, 2.1875rem);
+    line-height: 1.43;
+}
+
+.proevetraening .knap {
+    flex-shrink: 0;
+    width: min(37%, 27.5rem);
+    margin-top: clamp(1rem, 2.222vw, 2rem);
+    margin-inline-end: clamp(0rem, 3.5vw, 3.125rem);
+}
+
+.sidefod-indhold {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(18rem, 36%);
+    gap: 1.5rem 0;
+    min-height: clamp(13rem, 21.319vw, 19.1875rem);
+    padding-block: clamp(1.5rem, 3.472vw, 3.125rem) 1.5rem;
+}
+
+.sidefod .klubnavn {
+    align-self: center;
+    margin-top: 1.5rem;
+}
+
+.kontakt-titel {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+    margin-bottom: clamp(0.625rem, 1.458vw, 1.3125rem);
+}
+
+.kontakt-titel h2 {
+    font-size: clamp(1.75rem, 3.472vw, 3.125rem);
+    font-weight: 400;
+}
+
+.kontakt-titel p {
+    color: var(--tekst-paa-groen);
+    font-size: 1.125rem;
+    font-weight: 600;
+}
+
+.sidefod address {
+    font-style: normal;
+    font-size: clamp(1rem, 2.083vw, 1.875rem);
+    overflow-wrap: anywhere;
+}
+
+.sidefod li {
+    display: flex;
+    align-items: center;
+    gap: 0.875rem;
+    margin-top: 0.5rem;
+}
+
+@media (max-width: 75rem) {
+    nav,
+    .sidefod address {
+        color: var(--tekst-paa-groen);
+    }
+
+    .sidefod li img {
+        filter: brightness(0);
+    }
+}
+
+@media (max-width: 50rem) {
+    .sidehoved-indhold {
+        flex-wrap: wrap;
+    }
+
+    .hero-foto {
+        object-position: 62% center;
+    }
+
+    .hero::before {
+        background: linear-gradient(90deg, rgb(0 83 34 / 94%) 15%, rgb(0 83 34 / 36%));
+    }
+
+    .kortliste,
+    .sidefod-indhold {
+        grid-template-columns: 1fr;
+    }
+
+    .proevetraening {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .proevetraening .knap {
+        width: min(100%, 27.5rem);
+        margin: 0;
+    }
+
+    .sidefod .klubnavn {
+        margin-top: 0;
+    }
+}

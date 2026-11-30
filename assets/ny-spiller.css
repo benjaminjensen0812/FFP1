@@ -1,0 +1,90 @@
+.ny-spiller-indhold {
+    padding-block: clamp(2.5rem, 5.694vw, 5.125rem) clamp(3.5rem, 14.444vw, 13rem);
+}
+
+.ny-spiller-intro {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 1.25rem;
+}
+
+.ny-spiller-intro h1 {
+    font-size: clamp(2.5rem, 4.167vw, 3.75rem);
+    line-height: 1.1;
+}
+
+.ny-spiller-intro p,
+.ny-spiller-tekst p,
+.foerste-traening ul {
+    margin-top: clamp(1rem, 2.222vw, 2rem);
+    font-size: clamp(1.125rem, 2.083vw, 1.875rem);
+    line-height: 1.8;
+}
+
+.ny-spiller-intro img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 670 / 456;
+    object-fit: cover;
+}
+
+.ny-spiller-kort {
+    margin-top: clamp(2.5rem, 7.639vw, 6.875rem);
+}
+
+.ny-spiller-kort h2 {
+    font-size: clamp(1.375rem, 2.431vw, 2.1875rem);
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.ny-spiller-kort a {
+    min-height: 2.75rem;
+}
+
+.ny-spiller-tekst {
+    max-width: 63.3125rem;
+    margin-top: var(--sektionsafstand);
+}
+
+.ny-spiller-intro + .ny-spiller-tekst {
+    margin-top: clamp(3rem, 5.694vw, 5.125rem);
+}
+
+.ny-spiller-tekst p + p {
+    margin-top: clamp(1.5rem, 4.167vw, 3.75rem);
+}
+
+.ny-spiller-tekst h2,
+.foerste-traening h2 {
+    font-size: clamp(2rem, 3.472vw, 3.125rem);
+}
+
+.foerste-traening {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: clamp(1.25rem, 2.083vw, 1.875rem);
+    margin-top: clamp(3.5rem, 14.444vw, 13rem);
+}
+
+.foerste-traening ul {
+    display: grid;
+    gap: 0.375rem;
+    margin-bottom: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.foerste-traening .knap {
+    width: min(100%, 27.5rem);
+    margin: 0;
+    text-align: center;
+}
+
+@media (max-width: 50rem) {
+    .ny-spiller-intro {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
