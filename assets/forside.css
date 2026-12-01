@@ -187,12 +187,12 @@ nav [aria-current="page"] {
 .kort a {
     display: flex;
     align-items: center;
-    gap: 1rem;
+    gap: 0.5rem;
     color: var(--moerkegroen);
 }
 
-.knap span,
-.kort a span {
+.knap [aria-hidden="true"],
+.kort a [aria-hidden="true"] {
     font-size: 0.75em;
 }
 
@@ -209,13 +209,20 @@ nav [aria-current="page"] {
 }
 
 .hero-knap {
-    justify-content: space-between;
-    padding-inline-end: clamp(1rem, 2.5vw, 2.25rem);
     border-radius: var(--runding);
     font-weight: 400;
 }
 
-.knap:hover {
+.knap:hover,
+.kort a:has(> .linktekst):hover {
+    text-decoration: none;
+}
+
+.knap:hover .linktekst,
+.kort a:hover .linktekst {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.3em;
     text-decoration-skip-ink: none;
 }
 
@@ -262,7 +269,6 @@ nav [aria-current="page"] {
 }
 
 .kort a {
-    justify-content: space-between;
     margin-top: auto;
     min-height: 1.875rem;
     font-weight: 500;
