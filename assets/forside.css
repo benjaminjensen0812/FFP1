@@ -215,6 +215,10 @@ nav [aria-current="page"] {
     font-weight: 400;
 }
 
+.knap:hover {
+    text-decoration-skip-ink: none;
+}
+
 .knap:focus-visible {
     outline-color: white;
 }
