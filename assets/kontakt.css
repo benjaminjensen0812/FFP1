@@ -1,7 +1,7 @@
 .kontakt-indhold {
     display: grid;
-    gap: clamp(3.5rem, 11.111vw, 10rem);
-    padding-block: clamp(2.5rem, 5.694vw, 5.125rem) clamp(3.5rem, 11.111vw, 10rem);
+    gap: var(--sektionsafstand);
+    padding-block: clamp(2.5rem, 5.694vw, 5.125rem) var(--sektionsafstand);
 }
 
 .kontakt-indhold h2 {
@@ -40,7 +40,7 @@
 .kontakt-og-kort {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: clamp(2.5rem, 5.556vw, 5rem) 1.25rem;
+    column-gap: 1.25rem;
 }
 
 .kontakt-note {
@@ -145,5 +145,6 @@
 @media (max-width: 50rem) {
     .kontakt-og-kort {
         grid-template-columns: minmax(0, 1fr);
+        row-gap: var(--sektionsafstand);
     }
 }

@@ -1,5 +1,5 @@
 .hold-indhold {
-    padding-block: clamp(2.5rem, 5.694vw, 5.125rem) clamp(4rem, 18.264vw, 16.4375rem);
+    padding-block: clamp(2.5rem, 5.694vw, 5.125rem) var(--sektionsafstand);
 }
 
 .hold-indhold h1 {
@@ -8,7 +8,7 @@
     line-height: 1.1;
 }
 
-.holdgruppe + .holdgruppe {
+.hold-indhold > section + section {
     margin-top: var(--sektionsafstand);
 }
 
@@ -51,10 +51,6 @@
 
 .traeningstid {
     display: block;
-}
-
-.hold-indhold .proevetraening {
-    margin-top: clamp(4rem, 19.931vw, 17.9375rem);
 }
 
 .hold-indhold .proevetraening h2 {
