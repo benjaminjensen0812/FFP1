@@ -317,22 +317,12 @@ nav [aria-current="page"] {
 }
 
 .kontakt-titel {
-    display: flex;
-    align-items: baseline;
-    flex-wrap: wrap;
-    gap: 0.25rem 1rem;
     margin-bottom: clamp(0.625rem, 1.458vw, 1.3125rem);
 }
 
 .kontakt-titel h2 {
     font-size: clamp(1.75rem, 3.472vw, 3.125rem);
     font-weight: 400;
-}
-
-.kontakt-titel p {
-    color: var(--tekst-paa-groen);
-    font-size: 1.125rem;
-    font-weight: 600;
 }
 
 .sidefod address {
