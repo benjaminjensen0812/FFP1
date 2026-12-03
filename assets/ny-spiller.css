@@ -50,6 +50,10 @@
     max-width: 63.3125rem;
 }
 
+.ny-spiller-intro + .ny-spiller-tekst {
+    margin-block-start: calc(-0.2 * var(--sektionsafstand));
+}
+
 .ny-spiller-tekst p + p {
     margin-top: clamp(1.5rem, 4.167vw, 3.75rem);
 }
